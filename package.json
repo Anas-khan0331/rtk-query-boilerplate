@@ -2,12 +2,6 @@
   "name": "redux-setup",
   "version": "0.1.0",
   "private": true,
-  "scripts": {
-    "dev": "node init && next dev",
-    "build": "node init && next build",
-    "start": "node init && next start",
-    "lint": "eslint"
-  },
   "dependencies": {
     "@reduxjs/toolkit": "^2.11.2",
     "next": "16.1.1",
